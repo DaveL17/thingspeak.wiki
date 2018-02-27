@@ -10,12 +10,16 @@ Thingspeak Upload Settings apply to all operations of the plugin. There
 are three settings: API Key, Log File Path, and Local Server.
 
 - *API Key*  
-The API Key is your main Thingspeak API key found in your account 
-settings on the Thingspeak website. This key is required in order for 
-the plugin to communicate with Thingspeak and is used in constructing 
-Thingspeak API calls (like uploading data and configuring Thingspeak 
-Channels). This key is only retained locally and is not captured or 
-transmitted anywhere but Thingspeak.
+The API Key is your main Thingspeak Account API key. You can find it 
+in your account settings on the Thingspeak website -- this is not the write 
+key for an individual Thingspeak channel. (The plugin should be able 
+to determine the appropriate keys for each channel as needed.)
+
+  This key is required in order for the plugin to be able to communicate 
+with the Thingspeak server and is used in constructing Thingspeak API 
+calls (like uploading data and configuring Thingspeak Channels). This 
+key is only retained locally (on the user's Indigo Server) and is only 
+transmitted to the Thingspeak service.
 
 - *Log File Path*  
 The log file path is used to designate where you would like the plugin's 
