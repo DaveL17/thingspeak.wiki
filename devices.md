@@ -1,3 +1,5 @@
+![Configuration Menu](img/img_deviceConfigDialogv1.1.png)
+
 Thingspeak Plugin Devices are where most of the magic happens. Begin by 
 creating a new Thingspeak device within Indigo. There is only one device 
 model available—Thingspeak Data Upload Device:

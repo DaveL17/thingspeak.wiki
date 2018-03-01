@@ -1,4 +1,4 @@
-![Configuration Menu](img/img_deviceConfigDialogv1.1.png)
+![Configuration Menu](img/img_pluginConfigDialog_v1.1.png)
 
 All settings that affect the plugin’s overall operations are found in the 
 Plugin Configuration dialog. The settings are divided into four sections: 
