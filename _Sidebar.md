@@ -10,6 +10,7 @@
 [faqs](https://github.com/DaveL17/thingspeak/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/thingspeak/wiki/installation)  
 [menu items](https://github.com/DaveL17/thingspeak/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/thingspeak/wiki/privacy)  
 [requirements](https://github.com/DaveL17/thingspeak/wiki/requirements)  
 [scripting](https://github.com/DaveL17/thingspeak/wiki/scripting)  
 [triggers](https://github.com/DaveL17/thingspeak/wiki/triggers)  
