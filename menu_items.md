@@ -1,4 +1,4 @@
-![Menu Items](img/img_pluginMenuItemsv1.1.png)
+![Menu Items](img/img_plugin_menu_items_v1.1.png)
 
 There are a few custom menu items for the Thingspeak plugin:
 

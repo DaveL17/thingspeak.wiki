@@ -1,4 +1,4 @@
-nstalling the Thingspeak Plugin is accomplished in the same way that 
+Installing the Thingspeak Plugin is accomplished in the same way that 
 you would install other Indigo plugins. There are no additional steps 
 or other Python packages that need to be installed. From the computer 
 where the Indigo Server resides (you can’t directly install plugins 

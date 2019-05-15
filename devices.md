@@ -1,4 +1,4 @@
-![Configuration Menu](img/img_deviceConfigDialogv1.1.png)
+![Configuration Menu](img/img_device_config_dialog_v1.1.png)
 
 Thingspeak Plugin Devices are where most of the magic happens. Begin by 
 creating a new Thingspeak device within Indigo. There is only one device 

@@ -1,4 +1,4 @@
-![Thingspeak Logo](img/img_thingspeakLogo.png)
+![Thingspeak Logo](img/img_thingspeak_logo.png)
 
 ***NOTICE: Due to changes to the Thingspeak pricing model, the Thingspeak Plugin
 has been deprecated. I will continue to fix bugs and answer questions, but all 
